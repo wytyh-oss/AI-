@@ -1,6 +1,6 @@
 # Day4 Linux 笔记
 
-## 一、管道符统计行数
+## 管道符统计行数
 
 ### wc 统计文件总行数
 
@@ -8,7 +8,7 @@
 cat test.txt | wc -l
 ```
 
-## 二、查看网卡信息
+## 查看网卡信息
 
 ### 查看指定网卡（ens33）的单独信息
 
@@ -28,7 +28,7 @@ ip a show ens33 | head -3 | tail -1
 - `head -3`：只保留前 3 行
 - `tail -1`：在前 3 行里面拿最后 1 行，刚好是 `inet` 那一行（IP 行）
 
-## 三、grep 文本内容搜索
+## grep 文本内容搜索
 
 ### 常用选项
 
@@ -65,7 +65,7 @@ grep -i 'bash$' /data/passwd
 grep -iv 'root' /data/passwd
 ```
 
-## 四、tar 打包压缩笔记
+## tar 打包压缩笔记
 
 ### 为什么要打包压缩
 
